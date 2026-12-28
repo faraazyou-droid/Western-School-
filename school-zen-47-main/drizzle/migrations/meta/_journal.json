@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1788504648709,
+      "tag": "0000_restore_execute_on_rls_helpers",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1789123797367,
+      "tag": "0001_add_fee_corrections_extensions_and_late_interest",
+      "breakpoints": true
+    }
+  ]
+}

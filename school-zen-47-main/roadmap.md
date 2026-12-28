@@ -1,0 +1,2 @@
+- [ ] Make the opening screen admin-only with secure admin sign-up/sign-in flow
+- [ ] Publish the installable Western English School application
